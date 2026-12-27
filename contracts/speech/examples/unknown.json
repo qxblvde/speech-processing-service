@@ -1,0 +1,42 @@
+{
+  "schema_version": "dictai-transcript/v1",
+  "recording_id": "fixture-recording",
+  "job_id": "fixture-job",
+  "processing_version": "fixture-pipeline-v2",
+  "access": {
+    "owner_user_id": "fixture-owner",
+    "workspace_id": null
+  },
+  "duration_us": 5000000,
+  "speech_state": "speech",
+  "language": null,
+  "engines": [
+    {
+      "role": "combined",
+      "name": "fake",
+      "model": "synthetic-fixture",
+      "revision": "fixture-v1"
+    }
+  ],
+  "speakers": [],
+  "segments": [
+    {
+      "start_us": 1000000,
+      "end_us": 2000000,
+      "speaker_id": "UNKNOWN",
+      "text": "Unclear speaker.",
+      "confidence": null,
+      "language": "en",
+      "word_timing": "available",
+      "words": [
+        {
+          "start_us": 1000000,
+          "end_us": 2000000,
+          "text": "Unclear speaker.",
+          "confidence": null,
+          "language": "en"
+        }
+      ]
+    }
+  ]
+}

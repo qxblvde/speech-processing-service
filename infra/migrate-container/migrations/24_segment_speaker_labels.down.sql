@@ -1,0 +1,5 @@
+DROP TRIGGER detach_segment_speaker_membership_on_leave ON workspace_membership;
+DROP FUNCTION detach_segment_speaker_membership();
+DROP TRIGGER remove_segment_speaker_labels_on_delete ON speech_result_deletions;
+DROP FUNCTION remove_segment_speaker_labels();
+DROP TABLE speech_segment_speaker_labels;

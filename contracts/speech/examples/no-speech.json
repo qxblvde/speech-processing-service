@@ -1,0 +1,23 @@
+{
+  "schema_version": "dictai-transcript/v1",
+  "recording_id": "fixture-recording",
+  "job_id": "fixture-job",
+  "processing_version": "fixture-pipeline-v2",
+  "access": {
+    "owner_user_id": "fixture-owner",
+    "workspace_id": null
+  },
+  "duration_us": 5000000,
+  "speech_state": "no_speech",
+  "language": null,
+  "engines": [
+    {
+      "role": "combined",
+      "name": "fake",
+      "model": "synthetic-fixture",
+      "revision": "fixture-v1"
+    }
+  ],
+  "speakers": [],
+  "segments": []
+}

@@ -1,0 +1,8 @@
+.git
+.codegraph
+**/.env
+infra/data
+**/__pycache__
+**/.venv
+**/node_modules
+**/*.log

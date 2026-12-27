@@ -1,0 +1,47 @@
+{
+  "schema_version": "dictai-transcript/v1",
+  "recording_id": "fixture-recording",
+  "job_id": "fixture-job",
+  "processing_version": "fixture-pipeline-v2",
+  "access": {
+    "owner_user_id": "fixture-owner",
+    "workspace_id": null
+  },
+  "duration_us": 5000000,
+  "speech_state": "speech",
+  "language": "ru",
+  "engines": [
+    {
+      "role": "combined",
+      "name": "fake",
+      "model": "synthetic-fixture",
+      "revision": "fixture-v1"
+    }
+  ],
+  "speakers": [
+    {
+      "speaker_id": "speaker_1",
+      "label": "Speaker 1"
+    }
+  ],
+  "segments": [
+    {
+      "start_us": 500000,
+      "end_us": 1500000,
+      "speaker_id": "speaker_1",
+      "text": "Привет!",
+      "confidence": null,
+      "language": "ru",
+      "word_timing": "available",
+      "words": [
+        {
+          "start_us": 500000,
+          "end_us": 1500000,
+          "text": "Привет!",
+          "confidence": null,
+          "language": "ru"
+        }
+      ]
+    }
+  ]
+}
